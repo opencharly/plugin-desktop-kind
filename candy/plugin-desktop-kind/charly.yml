@@ -54,6 +54,6 @@ plugin-desktop-kind:
               #   - schema_parity_test.go asserts the served #*Input defs still match spec's
               #     authored surface, so the two copies cannot drift apart silently.
               #
-              # A verb plugin can do better — plugin-punktfunk probes its own `punktfunk:
-              # health` verb at runtime — but a KIND plugin serves no verb to dispatch.
+              # A verb plugin can do better — it can probe its own verb at runtime (a
+              # `<verb>: health` step) — but a KIND plugin serves no verb to dispatch.
               command: "true"
