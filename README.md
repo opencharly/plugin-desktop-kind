@@ -77,7 +77,7 @@ my-theme:
   words + both validators), `schema_parity_test.go` (asserts the served
   `#*Input` defs still match spec's authored surface), `cmd/serve/main.go`.
 - `charly.yml` — the root project manifest (`discover: candy`).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — user overview only.
 
 ## Related
